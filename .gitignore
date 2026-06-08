@@ -1,0 +1,47 @@
+# =========================
+# Настройки Visual Studio Code
+# =========================
+.vscode/
+*.code-workspace
+
+# =========================
+# Зависимости и пакеты
+# =========================
+node_modules/
+bower_components/
+jspm_packages/
+
+# =========================
+# Сборка и временные файлы
+# =========================
+dist/
+build/
+out/
+coverage/
+*.log
+*.sqlite
+
+# =========================
+# Системные и ОС файлы
+# =========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_modal.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.trash-*
+.nfs*

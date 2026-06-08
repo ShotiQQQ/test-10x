@@ -1,0 +1,30 @@
+.label {
+    display: flex;
+    align-items: center;
+    padding: 1px 8px;
+    border-radius: 4px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: #FFFFFF;
+
+    &--marketing {
+        background-color: #03CEA4;
+    }
+
+    &--managment {
+        background-color: #5A87FC;
+    }
+
+    &--hr {
+        background-color: #F89828;
+    }
+
+    &--design {
+        background-color: #F52F6E;
+    }
+
+    &--dev {
+        background-color: #7772F1;
+    }
+}

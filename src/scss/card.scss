@@ -1,0 +1,61 @@
+@use 'label';
+
+.card {
+    max-width: 390px;
+    height: 100%;
+    background-color: #FFF;
+    border: 1px solid #E5E8ED;
+    box-shadow: 0px 80px 80px -20px rgba(154, 156, 165, 0.08), 0px 30px 24px -10px rgba(154, 156, 165, 0.05), 0px 12px 10px -6px rgba(154, 156, 165, 0.04), 0px 4px 4px -4px rgba(30, 33, 44, 0.03);
+    border-radius: 4px;
+    overflow: hidden;
+
+    &__image {
+        max-height: 240px;
+    }
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 20px;
+        padding: 24px;
+    }
+
+    &__title {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 150%;
+        color: #1E212C;
+    }
+
+    &__footer {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+
+    &__price {
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 150%;
+        color: #FF4242;
+    }
+
+    &__author {
+        position: relative;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 150%;
+        color: #787A80;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 3px;
+            left: -8px;
+            bottom: 5px;
+            background-color: #787A80;
+            width: 1px;
+        }
+    }
+}

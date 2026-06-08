@@ -1,0 +1,38 @@
+@use 'card';
+
+.cards {
+    &__container {
+
+    }
+
+    &__list {
+        display: flex;
+        gap: 30px;
+        flex-wrap: wrap;
+        margin-bottom: 80px;
+    }
+
+    &__item {
+        min-height: 100%;
+    }
+
+    &__footer {
+        width: fit-content;
+        margin: 0 auto;
+    }
+
+    &__load-more-btn {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 160%;
+        color: #424551;
+    }
+
+    &__btn-icon {
+        width: 24px;
+        height: 24px;
+    }
+}

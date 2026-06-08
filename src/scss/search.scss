@@ -1,0 +1,37 @@
+.search {
+    width: 100%;
+    max-width: 315px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: end;
+    background-color: #FFF;
+    border: 1px solid #D7DADD;
+    border-radius: 4px;
+    padding: 11px 16px 12px 0;
+
+    &__input {
+        position: absolute;
+        inset: 0 44px 0 16px;
+        border: none;
+        background: none;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 150%;
+        color: #9A9CA5;
+
+        &:focus {
+            outline: none;
+        }
+
+        &::-webkit-search-cancel-button {
+            display: none;
+        }
+    }
+
+    &__icon {
+        width: 16px;
+        height: 16px;
+    }
+}

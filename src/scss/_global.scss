@@ -1,36 +1,53 @@
 @use "variables";
+@use 'header';
+@use 'filters';
+@use 'search';
+@use 'cards';
+
+* {
+    font-family: 'Lato', sans-serif;
+}
 
 body {
-    font-family: 'Lato', sans-serif;
     font-weight: 400;
 }
 
 .container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 15px;
+    max-width: 1260px;
+    margin: 0 auto;
+    padding: 0 15px;
 }
 
-.btn {
-  
+.title {
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 130%;
 }
 
-.header {
- 
-}
+.filter-button {
+    padding: 10 30px 10 20px;
+    border-radius: 4px;
+    text-align: center;
+    color: #9A9CA5;
 
-.hero {
-  
-}
+    &--active {
+        color: #FF3F3A;
+        outline: 1px solid #FF3F3A;
+    }
 
-.cards {
- 
-}
+    &__text {
+        position: relative;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 160%;
+    }
 
-.card {
-  
-}
-
-.footer {
-  
+    &__counter {
+        position: absolute;
+        top: 0;
+        left: calc(100% + 4px);
+        font-weight: 900;
+        font-size: 10px;
+        line-height: 150%;
+    }
 }

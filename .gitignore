@@ -20,6 +20,7 @@ out/
 coverage/
 *.log
 *.sqlite
+.parcel_cache/
 
 # =========================
 # Системные и ОС файлы

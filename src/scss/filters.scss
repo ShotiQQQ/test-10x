@@ -1,7 +1,25 @@
 .filters {
     display: flex;
-    align-items: center;
-    gap: 12px;
+    gap: 13px;
+    min-width: min-content;
+    flex-wrap: nowrap;
+
+    &__button {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    &__wrapper {
+        overflow-x: auto;
+        overflow-y: visible;
+        -webkit-overflow-scrolling: touch;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+
+        scrollbar-width: none;
+    }
    
     &-content {
         min-height: 46px;
@@ -11,6 +29,8 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
         }
 
         &__search {

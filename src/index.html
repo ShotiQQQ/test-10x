@@ -18,7 +18,8 @@
   <main>
     <section class="filters-content">
       <div class="container filters-content__container">
-        <ul class="filters">
+        <div class="filters__wrapper">
+            <ul class="filters">
           <li class="filters__item">
             <button class="filter-button filter-button--active filters__button">
               <span class="filter-button__text">
@@ -38,7 +39,7 @@
           <li class="filters__item">
             <button class="filter-button filters__button">
               <span class="filter-button__text">
-                Managment
+                Management
                 <span class="filter-button__counter">3</span>
               </span>
             </button>
@@ -54,7 +55,7 @@
           <li class="filters__item">
             <button class="filter-button filters__button">
               <span class="filter-button__text">
-                Desing
+                Design
                 <span class="filter-button__counter">2</span>
             </span>
             </button>
@@ -68,6 +69,7 @@
             </button>
           </li>
         </ul>
+        </div>
 
         <div class="search filters-content__search">
           <input class="search__input" type="search" placeholder="Search course..." name="search" id="search">
@@ -107,7 +109,7 @@
               
               <div class="card__container">
                 <span class="label label--managment card__label">
-                  Managment
+                  Management
                 </span>
 
                 <h2 class="card__title">Prduct Management Fundamentals</h2>
@@ -128,8 +130,8 @@
                   HR & Recruting
                 </span>
 
-                <h2 class="card__title">HR  Management and Analytics</h2>
-
+                <h2 class="card__title">HR&nbsp; Management and Analytics</h2>
+                <!-- &nbsp для pixel perfect - по-хорошму не нужно так делать, дизайнер оставил два пробела в макете -->
                 <p class="card__footer">
                   <span class="card__price">$200</span>
                   <span class="card__author">by Leslie Alexander Li</span>

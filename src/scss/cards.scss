@@ -1,15 +1,12 @@
 @use 'card';
 
 .cards {
-    &__container {
-
-    }
-
     &__list {
         display: flex;
-        gap: 30px;
+        justify-content: center;
+        gap: 29px;
         flex-wrap: wrap;
-        margin-bottom: 80px;
+        margin-bottom: 78px;
     }
 
     &__item {

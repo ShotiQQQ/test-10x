@@ -21,7 +21,7 @@
         <div class="filters__wrapper">
             <ul class="filters">
           <li class="filters__item">
-            <button class="filter-button filter-button--active filters__button">
+            <button class="filter-button filter-button--active filters__button" data-category="all">
               <span class="filter-button__text">
                 All
                 <span class="filter-button__counter">17</span>
@@ -29,7 +29,7 @@
             </button>
           </li>
           <li class="filters__item">
-            <button class="filter-button filters__button">
+            <button class="filter-button filters__button" data-category="marketing">
               <span class="filter-button__text">
                 Marketing
                 <span class="filter-button__counter">4</span>
@@ -37,7 +37,7 @@
             </button>
           </li>
           <li class="filters__item">
-            <button class="filter-button filters__button">
+            <button class="filter-button filters__button" data-category="management">
               <span class="filter-button__text">
                 Management
                 <span class="filter-button__counter">3</span>
@@ -45,7 +45,7 @@
             </button>
           </li>
           <li class="filters__item">
-            <button class="filter-button filters__button">
+            <button class="filter-button filters__button" data-category="hr">
               <span class="filter-button__text">
                 HR & Recruiting
                 <span class="filter-button__counter">5</span>
@@ -53,7 +53,7 @@
             </button>
           </li>
           <li class="filters__item">
-            <button class="filter-button filters__button">
+            <button class="filter-button filters__button" data-category="design">
               <span class="filter-button__text">
                 Design
                 <span class="filter-button__counter">2</span>
@@ -61,7 +61,7 @@
             </button>
           </li>
           <li class="filters__item">
-            <button class="filter-button filters__button">
+            <button class="filter-button filters__button" data-category="dev">
               <span class="filter-button__text">
                 Development
                 <span class="filter-button__counter">3</span>
@@ -85,9 +85,9 @@
     <section class="cards">
       <div class="container cards__container">
         <ul class="cards__list">
-          <li class="cards__item">
+          <li class="cards__item" data-category="marketing" data-title="The Ultimate Google Ads Training Course">
             <article class="card cards__card">
-              <img src="assets/images/1.png" width="390" height="240" alt="Изображение" class="card__image">
+              <img src="assets/images/1.png" width="390" height="240" alt="Jerome Bell photo" class="card__image">
               
               <div class="card__container">
                 <span class="label label--marketing card__label">
@@ -103,9 +103,9 @@
               </div>
             </article>
           </li>
-          <li class="cards__item">
+          <li class="cards__item" data-category="management" data-title="Prduct Management Fundamentals">
             <article class="card cards__card">
-              <img src="assets/images/2.png" width="390" height="240" alt="Изображение" class="card__image">
+              <img src="assets/images/2.png" width="390" height="240" alt="Marvin McKinney photo" class="card__image">
               
               <div class="card__container">
                 <span class="label label--managment card__label">
@@ -121,9 +121,9 @@
               </div>
             </article>
           </li>
-          <li class="cards__item">
+          <li class="cards__item" data-category="hr" data-title="HR & Recruting">
             <article class="card cards__card">
-              <img src="assets/images/3.png" width="390" height="240" alt="Изображение" class="card__image">
+              <img src="assets/images/3.png" width="390" height="240" alt="Leslie Alexander Li photo" class="card__image">
               
               <div class="card__container">
                 <span class="label label--hr card__label">
@@ -139,7 +139,7 @@
               </div>
             </article>
           </li>
-          <li class="cards__item">
+          <li class="cards__item" data-category="marketing" data-title="Kristin Watson photo">
             <article class="card cards__card">
               <img src="assets/images/4.png" width="390" height="240" alt="Изображение" class="card__image">
               
@@ -157,9 +157,9 @@
               </div>
             </article>
           </li>
-          <li class="cards__item">
+          <li class="cards__item" data-category="design" data-title="Graphic Design Basic">
             <article class="card cards__card">
-              <img src="assets/images/5.png" width="390" height="240" alt="Изображение" class="card__image">
+              <img src="assets/images/5.png" width="390" height="240" alt="Guy Hawkins photo" class="card__image">
               
               <div class="card__container">
                 <span class="label label--design card__label">
@@ -175,9 +175,9 @@
               </div>
             </article>
           </li>
-          <li class="cards__item">
+          <li class="cards__item" data-category="management" data-title="Business Development Management">
             <article class="card cards__card">
-              <img src="assets/images/6.png" width="390" height="240" alt="Изображение" class="card__image">
+              <img src="assets/images/6.png" width="390" height="240" alt="Dianne Russell photo" class="card__image">
               
               <div class="card__container">
                 <span class="label label--managment card__label">
@@ -193,9 +193,9 @@
               </div>
             </article>
           </li>
-          <li class="cards__item">
+          <li class="cards__item" data-category="dev" data-title="Highload Software Architecture">
             <article class="card cards__card">
-              <img src="assets/images/7.png" width="390" height="240" alt="Изображение" class="card__image">
+              <img src="assets/images/7.png" width="390" height="240" alt="Brooklyn Simmons photo" class="card__image">
               
               <div class="card__container">
                 <span class="label label--dev card__label">
@@ -211,9 +211,9 @@
               </div>
             </article>
           </li>
-          <li class="cards__item">
+          <li class="cards__item" data-category="hr" data-title="Human Resources – Selection and Recruitment">
             <article class="card cards__card">
-              <img src="assets/images/8.png" width="390" height="240" alt="Изображение" class="card__image">
+              <img src="assets/images/8.png" width="390" height="240" alt="Kathryn Murphy photo" class="card__image">
               
               <div class="card__container">
                 <span class="label label--hr card__label">
@@ -229,9 +229,9 @@
               </div>
             </article>
           </li>
-          <li class="cards__item">
+          <li class="cards__item" data-category="design" data-title="User Experience. Human-centered Design">
             <article class="card cards__card">
-              <img src="assets/images/9.png" width="390" height="240" alt="Изображение" class="card__image">
+              <img src="assets/images/9.png" width="390" height="240" alt="Cody Fisher photo" class="card__image">
               
               <div class="card__container">
                 <span class="label label--design card__label">
